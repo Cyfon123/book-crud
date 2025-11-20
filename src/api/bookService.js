@@ -1,6 +1,6 @@
 import axios from "axios";
 
-const API_URL = "http://localhost:8081/book";
+const API_URL = "http://13.126.181.33:8080/book";
 
 class BookService {
   getAllBooks() {
